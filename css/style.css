@@ -1,0 +1,116 @@
+.clear {
+    clear: both;
+}
+
+.bg-color {
+    background-color: rgb(220, 226, 231);
+    padding: 50px;
+}
+
+.cnter {
+    border-radius: 50px;
+    background-color: white;
+}
+
+.Header {
+    background-color: blue;
+    margin: 50px 50px;
+    padding: 50px 50px;
+    /* ;width: 500px; */
+    text-align: center;
+    border-radius: 50px;
+}
+
+.padding .inline {
+    float: left;
+    margin-right: 20px;
+    padding: 20px;
+
+
+
+}
+
+.padding {
+    padding: 30px;
+    margin: 50px;
+
+
+}
+
+.name {
+    color: white
+}
+
+.ancor {
+    color: black;
+    padding: 10px;
+    background-color: rgb(121, 113, 192);
+    border-radius: 20px;
+
+}
+
+.blue {
+    color: blue
+}
+
+.contact {
+    background-color: blue;
+    padding: 20px 40px 20px 20px;
+    margin: 50px;
+}
+
+.cwhite {
+    color: white
+}
+
+.Header h3 {
+    color: azure;
+    padding: 20px 30px
+}
+
+.padding .h2 {
+
+    color: blue
+}
+
+.padding .img {
+    width: 120px;
+border-radius: 50%;
+}
+
+.padding .wh-80 {
+    width: 65px;
+    border: 2px solid lightgray;
+    border-radius: 15px;
+
+}
+
+.name-1 {
+    background-color: antiquewhite;
+    border-radius: 30px;
+    border: 2px solid lightgrey;
+}
+
+.name-2 {
+    background-color: antiquewhite;
+    border-radius: 30px;
+    border: 2px solid lightgray;
+}
+
+.div-1 {
+
+    border-radius: 20px;
+    padding-inline: 20px;
+    border: 2px solid lightgray;
+    border-left: 4px solid blue;
+    margin-top: 10px;
+}
+
+.lin-1 {
+    float: left;
+    margin-right: 20px;
+    border: 2px solid lightgrey;
+    border-radius: 15px;
+    background-color: grey;
+    padding: 14px;
+}
